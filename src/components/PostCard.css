@@ -1,0 +1,71 @@
+.post-card{
+    width: 400px;
+    background : white;
+    border-radius: 8px;
+    padding:20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    position: relative;
+    transition: all 0.3 ease;
+    border-left: 4px solid #3498db;
+
+}
+
+.post-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0,0,0,1.5);
+}
+
+.remove-btn{
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width:30px;
+    height:30px;
+    border-radius: 50%;
+    background-color: #ff4444;
+    color: white;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor:pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.2s ease;
+}
+
+.post-title{
+    font-size: 18px;
+    font-weight: bold;
+    color:#2c3e50;
+    margin:0 0 10px 0;
+    padding-right: 40px;
+    line-height: 1.4
+}
+
+.post-body{
+    font-size: 14px;
+    color:#7f8c8d;
+    line-height: 1.6;
+    margin: 0 0 15px 0;
+    min-height: 60px;
+}
+
+.post-footer{
+    display: flex;
+    justify-content: flex-end;
+    border-top : 1px solid #ecf0f1;
+    padding-top: 10px;
+}
+
+.post-date{
+    font-size: 12px;
+    color:#95a5a6;
+    font-style: italic;
+    padding-bottom: 10px;
+}
+
+.post-image{
+    width: 100%;
+}

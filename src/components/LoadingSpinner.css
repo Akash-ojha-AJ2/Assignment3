@@ -1,0 +1,36 @@
+.loading-conatiner{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+    
+}
+.spinner{
+    width: 60px;
+    height: 60px;
+    border: 6px solid #241d1d;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-bottom: 20px;
+}
+
+@keyframes spin {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    };
+}
+
+.loading-text {
+    color:black;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.loading-subtext{
+    color:#241d1d;
+    font-size: 14px;
+}

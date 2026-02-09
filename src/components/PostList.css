@@ -1,0 +1,41 @@
+.post-list-conatiner{
+    max-width: 1200px;
+   margin: 0 auto;
+    padding: 20px;
+}
+
+.app-title{
+    text-align: center;
+    color: rgb(54, 53, 52);
+    font-size: 32px;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid black
+}
+
+.error-alert{
+    background-color: black;
+    border: 1px solid black;
+    color:blueviolet;
+    padding: 12px 20px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.posts-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:25px;
+    margin-bottom: 30px;
+}
+
+.post-count{
+    text-align: center;
+    color: beige;
+    font-size: 14px;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid black;
+}
+
